@@ -11,3 +11,7 @@ path_to_input_data = data_folder / 'Online_Retail.xlsx'
 
 path_to_output_data = data_folder / 'online_retail_output.csv'
 
+if not path_to_input_data.is_file():
+    raise FileNotFoundError(f'Input dataset not found at: {path_to_input_data}')
+
+print("Validation successful!")
