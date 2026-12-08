@@ -16,8 +16,18 @@ if not path_to_input_data.is_file():
 
 print("Validation successful!")
 
-retail_data_file = pd.read_excel(path_to_input_data, engine="openpyxl")
+column_types = {"InvoiceNo":"string", "StockCode":"string", "CustomerID":"string"}
+
+retail_data_file = pd.read_excel(path_to_input_data, dtype=column_types, engine="openpyxl")
 
 print("Data parsed successfully!")
 
 print(retail_data_file.head())
+
+print(retail_data_file.dtypes)
+
+retail_data_file.info()
+
+print(retail_data_file.shape)
+
+print(retail_data_file.columns)
