@@ -1,2 +1,2 @@
 # DataBricks-Retail-LakeHouse
-An end to end retail data engineering pipelines utilizing Databricks, Pyspark, Delta Lake, and Medallion Architecture.
+An end to end retail data engineering pipelines utilizing Databricks, Pyspark, Delta Lake, and Medallion Architecture. The plan is to ingest retail data through a pipeline and neatly display it on a dashboard in Databricks.
