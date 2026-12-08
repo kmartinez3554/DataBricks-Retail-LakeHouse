@@ -16,7 +16,11 @@ if not path_to_input_data.is_file():
 
 print("Validation successful!")
 
-column_types = {"InvoiceNo":"string", "StockCode":"string", "CustomerID":"string"}
+column_types = {
+    "InvoiceNo":"string", 
+    "StockCode":"string", 
+    "CustomerID":"string"
+    }
 
 retail_data_file = pd.read_excel(path_to_input_data, dtype=column_types, engine="openpyxl")
 
@@ -31,3 +35,11 @@ retail_data_file.info()
 print(retail_data_file.shape)
 
 print(retail_data_file.columns)
+
+print("This is the sum of missing values per column:\n", retail_data_file.isna().sum())
+
+print("This is the missing percentage of values in the file per column:\n",(retail_data_file.isna().mean() * 100).round(2),"%")
+
+print("Amount of duplicate data:", retail_data_file.duplicated(keep='first').sum())
+
+print("Statistics:\n", retail_data_file.describe())
