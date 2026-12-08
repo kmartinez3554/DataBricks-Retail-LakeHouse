@@ -15,3 +15,9 @@ if not path_to_input_data.is_file():
     raise FileNotFoundError(f'Input dataset not found at: {path_to_input_data}')
 
 print("Validation successful!")
+
+retail_data_file = pd.read_excel(path_to_input_data, engine="openpyxl")
+
+print("Data parsed successfully!")
+
+print(retail_data_file.head())
