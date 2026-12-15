@@ -97,7 +97,7 @@ def validate_export(retail_data_file: pd.DataFrame, path_to_output_data: Path, c
     print("Full content validation successful!")
     
 def main() -> None:
-    """Main function for program """
+    """ Main function for program """
     column_types = {
         "InvoiceNo":"string", 
         "StockCode":"string", 
